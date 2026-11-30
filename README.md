@@ -29,6 +29,12 @@ https://raw.githubusercontent.com/waittide/xrss-source/main/index.min.json
 | --- | --- | --- | --- |
 | `community/v2ex.js` | V2EX | `/topics/:type?`<br>`/node/:name` | V2EX 全站热门/最新主题与指定节点订阅 |
 
+### 资讯媒体（`news/`）
+
+| 文件 | 插件 | 路由 | 说明 |
+| --- | --- | --- | --- |
+| `news/sspai.js` | 少数派 | `/index`<br>`/matrix`<br>`/tag/:keyword`<br>`/column/:id`<br>`/topic/:id`<br>`/topics`<br>`/author/:id`<br>`/series` | 少数派首页、Matrix 精选、标签、专栏、专题、作者与付费栏目 |
+
 ### 通用解析（`general/`）
 
 | 文件 | 插件 | 路由 | 说明 |
