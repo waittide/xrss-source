@@ -14,7 +14,7 @@
 https://raw.githubusercontent.com/waittide/xrss-source/main/index.min.json
 ```
 
-## 插件清单（共 21 个）
+## 插件清单（共 22 个）
 
 ### 编程与 AI（`programming/`）
 
@@ -26,6 +26,7 @@ https://raw.githubusercontent.com/waittide/xrss-source/main/index.min.json
 | `programming/huggingface.js` | Hugging Face | `/daily-papers/:minVotes?`<br>`/blog` | Hugging Face Daily Papers 与官方技术博客 |
 | `programming/arxiv.js` | arXiv | `/category/:cat?`<br>`/search/:keyword` | arXiv 学科分类与关键词论文订阅 |
 | `programming/infoq.js` | InfoQ 中文站 | `/recommend`<br>`/topic/:id` | InfoQ 首页推荐与指定话题文章 |
+| `programming/baoyu.js` | 宝玉的分享 | `/feed`<br>`/blog`<br>`/translations` | 宝玉的分享全文订阅（补全官方 feed.xml 完整正文与题图） |
 
 ### 资讯媒体（`news/`）
 
